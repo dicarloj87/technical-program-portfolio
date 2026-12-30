@@ -8,8 +8,8 @@ My interest in technology extends beyond my professional responsibilities. Throu
 
 ## Projects
 
-### [Incident Command Board](projects/incident-command/README.md)
-A digital incident management platform designed to improve coordination, resource tracking, and information sharing during emergency operations.
+### [Integrated Command & Operations Platform](projects/incident-command/README.md)
+A multifunctional enterprise software platform designed to integrate operational planning, command, coordination, and management. Originally developed to address public safety operational challenges, the platform is being designed with an emphasis on security, scalability, system integration, and adaptability across multiple industries.
 
 ### [UAS Operations Management Platform](projects/uas-operations/README.md)
 A centralized platform designed to support public safety drone programs through personnel management, training records, flight documentation, equipment tracking, and operational coordination.
